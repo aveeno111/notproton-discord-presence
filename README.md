@@ -15,13 +15,13 @@ There are no other dependencies.
 
 ## Install
 
-Download or clone this repository, then run this in its folder:
+1. Download [NotProtonDiscordPresence.zip](https://github.com/aveeno111/notproton-discord-presence/releases/latest/download/NotProtonDiscordPresence.zip) and unzip it.
+2. Double-click `Install.command`.
+3. macOS will probably block it the first time, because the download isn't signed by an Apple-registered developer. If you trust it, go to **System Settings → Privacy & Security**, click **Open Anyway**, and confirm.
 
-```bash
-./install.sh
-```
+It lists your games and the Discord entry each one uses, then starts the helper. The helper also starts each time you log in. You can delete the download afterwards. To update, download the new version and install it the same way.
 
-It lists your games and the Discord entry each one uses, then starts the helper. The helper also starts each time you log in. Run `./install.sh` again to update.
+If you cloned the repository instead, run `./install.sh` in its folder.
 
 In Discord, turn on activity sharing in the activity privacy settings.
 
@@ -49,6 +49,4 @@ The log is at `~/Library/Application Support/NotProtonDiscordPresence/presence.l
 
 ## Uninstall
 
-```bash
-./uninstall.sh
-```
+Double-click `Uninstall.command` from the download, or run `./uninstall.sh`. It keeps `overrides.json` if you made one.
