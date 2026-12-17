@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.log
+*.tmp
+discord-games.json
+game-folders.json
+overrides.json
