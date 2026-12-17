@@ -50,3 +50,7 @@ The log is at `~/Library/Application Support/NotProtonDiscordPresence/presence.l
 ## Uninstall
 
 Double-click `Uninstall.command` from the download, or run `./uninstall.sh`. It keeps `overrides.json` if you made one.
+
+## License
+
+[MIT](LICENSE)
